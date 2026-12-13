@@ -4,17 +4,15 @@ from __future__ import annotations
 import logging
 from typing import Any
 
+import boto3
+import botocore
 import voluptuous as vol
-
 from homeassistant import config_entries
 from homeassistant.core import HomeAssistant
 from homeassistant.data_entry_flow import FlowResult
 from homeassistant.exceptions import HomeAssistantError
 
 from .const import DOMAIN, SUPPORTED_REGIONS
-
-import boto3
-import botocore
 
 _LOGGER = logging.getLogger(__name__)
 

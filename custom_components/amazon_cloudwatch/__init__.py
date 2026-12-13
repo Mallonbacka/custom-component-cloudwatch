@@ -1,8 +1,9 @@
 """The Amazon CloudWatch integration."""
 from __future__ import annotations
-import logging
-import boto3
 
+import logging
+
+import boto3
 from homeassistant.config_entries import ConfigEntry
 from homeassistant.core import HomeAssistant, ServiceCall
 
